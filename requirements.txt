@@ -1,0 +1,8 @@
+streamlit
+anomalib==2.9.1
+matplotlib
+huggingface_hub
+numpy
+Pillow
+torch
+torchvision
